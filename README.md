@@ -2,11 +2,11 @@
 <h1 align="center">Soumyajit Nandi</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=23&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=800&height=50&lines=AI%2FML+Engineer;Full-Stack+Developer;Product+Engineer;Entrepreneur" />
+  <strong>AI Engineer · Software Developer · Product Builder · Entrepreneur</strong>
 </p>
 
 <p align="center">
-  Artificial Intelligence · Software Engineering · Entrepreneurship
+  Building intelligent systems, scalable software, and AI-native products.
 </p>
 
 <p align="center">
@@ -23,15 +23,13 @@
 
 ---
 
-## About
+## About Me
 
-Computer Science undergraduate at Polaris School of Technology, Bengaluru, working at the intersection of artificial intelligence, software engineering, and entrepreneurship.
+Computer Science undergraduate at **Polaris School of Technology, Bengaluru**, working at the intersection of artificial intelligence, software engineering, product development, and entrepreneurship.
 
-Focused on building intelligent systems, scalable software architectures, and AI-native products. Experienced in full-stack development, mobile engineering, LLM orchestration, retrieval systems, and multi-agent architectures.
+My engineering interests include agentic AI, large language models, distributed systems, scalable backend architectures, and end-to-end product development.
 
-Interested in solving real-world problems through engineering, product thinking, and business execution.
-
----
+I believe in combining technical depth, product thinking, and business execution to build solutions that create meaningful real-world impact.
 
 ## Experience
 
@@ -39,9 +37,7 @@ Interested in solving real-world problems through engineering, product thinking,
 - Insighte
 - HackerEarth
 
----
-
-## Technical Skills
+## Technical Expertise
 
 ### Programming Languages
 
@@ -54,7 +50,7 @@ Python · JavaScript · TypeScript · Java · Kotlin · Dart · SQL
 ### Artificial Intelligence & Machine Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
 </p>
 
 <p>
@@ -63,32 +59,31 @@ Python · JavaScript · TypeScript · Java · Kotlin · Dart · SQL
   <img src="https://img.shields.io/badge/Hugging_Face-181717?style=flat-square&logo=huggingface&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-181717?style=flat-square&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-181717?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SciPy-181717?style=flat-square&logo=scipy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Ollama-181717?style=flat-square&logo=ollama&logoColor=white"/>
 </p>
 
-Generative AI · Agentic AI · Multi-Agent Systems · LLM Orchestration · Retrieval-Augmented Generation · Prompt Engineering · Semantic Search · Embeddings · Reranking · Model Evaluation · Deep Learning · NLP · Computer Vision
+Generative AI · Agentic AI · Multi-Agent Systems · LLM Orchestration · RAG · Semantic Search · Embeddings · Reranking · Model Evaluation · Prompt Engineering · Deep Learning · NLP · Computer Vision
 
 ### Frontend Engineering
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,html,css,tailwind,vite&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark"/>
 </p>
 
-React.js · Next.js · TypeScript · Tailwind CSS · Shadcn/UI · Radix UI · Framer Motion · Zustand · Recharts
+React.js · Next.js · Tailwind CSS · shadcn/ui · Radix UI · Framer Motion · Zustand · Recharts
 
 ### Backend Engineering
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
 </p>
 
-Node.js · Express.js · FastAPI · REST APIs · WebSockets · Server-Sent Events · Microservices · JWT · OAuth 2.0 · RBAC · Webhooks
+Node.js · Express.js · FastAPI · REST APIs · WebSockets · Server-Sent Events · Microservices · Authentication · Authorization · Webhooks
 
 ### Databases & Storage
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,supabase,firebase&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,supabase,firebase,prisma&theme=dark"/>
 </p>
 
 MongoDB · PostgreSQL · MySQL · Redis · Supabase · Firebase · Vector Databases · Mongoose · Prisma · Cloudinary
@@ -104,58 +99,52 @@ Android SDK · Jetpack Compose · React Native · Expo · Flutter · MVVM · BLo
 ### Infrastructure & Developer Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,apple,bash,postman,vercel,vscode,gcp&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,apple,bash,postman,gcp,vercel&theme=dark"/>
 </p>
 
-Docker · Git · GitHub · Linux · macOS · Bash · Postman · Vercel · Google Cloud · n8n
+Docker · Git · GitHub · Linux · macOS · Bash · Postman · Google Cloud · Vercel · n8n
 
 ---
 
-## Engineering Interests
+## Areas of Interest
 
-| Domain | Areas of Focus |
+| Domain | Focus |
 | :--- | :--- |
-| Artificial Intelligence | Generative AI, Agentic AI, Multi-Agent Systems |
-| LLM Engineering | RAG, Orchestration, Retrieval, Evaluation |
-| Machine Learning | Deep Learning, NLP, Computer Vision |
+| Artificial Intelligence | Generative AI, Agentic AI, Multi-Agent Architectures |
+| LLM Engineering | Retrieval, Orchestration, Evaluation, Context Engineering |
 | Software Engineering | System Design, Distributed Systems, Microservices |
-| Backend Engineering | API Design, Scalability, Database Architecture |
-| Product Engineering | AI-Native Applications, SaaS, Automation |
+| Backend Engineering | Scalability, API Design, Database Architecture |
+| Open Source | Collaborative Engineering, Developer Infrastructure |
+| Product Engineering | AI-Native Products, SaaS, Workflow Automation |
 | Entrepreneurship | Product Strategy, Business Development, Growth |
 
 ---
 
-## GitHub Statistics
+## GitHub Activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=soumyajitnandi0&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=soumyajitnandi0&theme=github-dark-blue&hide_border=true"/>
+  <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soumyajitnandi0&theme=github_dark" alt="GitHub Profile Summary"/>
 </div>
 
 <div align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumyajitnandi0&layout=compact&theme=github_dark&hide_border=true&langs_count=10"/>
+  <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumyajitnandi0&theme=github_dark" alt="GitHub Statistics"/>
+  <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=soumyajitnandi0&theme=github_dark" alt="Top Languages"/>
+</div>
+
+<div align="center">
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=soumyajitnandi0&theme=github-dark-blue&hide_border=true" alt="Contribution Streak"/>
 </div>
 
 ---
-
-## Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/soumyajit-nandi-5298b4260/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:soumyajitnandi7384@gmail.com">Email</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/soumyajitnandi0">GitHub</a>
-  &nbsp;·&nbsp;
   <a href="https://www.instagram.com/nobodyowess/">Instagram</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=soumyajitnandi0&style=flat-square&color=grey&label=Profile+Views"/>
-</p>
-
----
-
-<p align="center">
-  <sub>Building at the intersection of intelligence, engineering, and business.</sub>
+  <sub>Engineering intelligent systems. Building meaningful products.</sub>
 </p>
