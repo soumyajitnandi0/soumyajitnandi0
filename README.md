@@ -26,11 +26,19 @@ A finance dashboard that brings financial data into a single view with interacti
 
 `TypeScript` `Next.js` `Recharts` `Zustand`
 
-## Engineering toolkit
+## Tech stack
 
-| Area | Tools I use |
-| :--- | :--- |
-| AI and retrieval | Python, PyTorch, LangGraph, LangChain, Hugging Face |
-| Web and APIs | TypeScript, React, Next.js, Node.js, FastAPI |
-| Data and infrastructure | PostgreSQL, MongoDB, Redis, Docker, Google Cloud |
-| Mobile | Kotlin, Jetpack Compose, Flutter, React Native |
+<p align="center">
+  <img width="78%" src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,ts,js,react,nextjs,tailwind,nodejs,express,postgres,mongodb,redis,docker,gcp,git,linux,kotlin,flutter&amp;perline=11&amp;theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, Redis, Docker, Google Cloud, Git, Linux, Kotlin and Flutter">
+</p>
+
+<p align="center">
+  <strong>LLM development</strong> &nbsp; LangGraph · LangChain · Hugging Face · Ollama
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img width="39%" align="middle" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumyajitnandi0&amp;theme=github_dark" alt="GitHub stats including stars, commits, pull requests, issues and repositories contributed to">
+  <img width="58.3%" align="middle" src="https://streak-stats.demolab.com/?user=soumyajitnandi0&amp;theme=github-dark-blue&amp;background=0D1117&amp;border=2E343B&amp;ring=65F4DC&amp;fire=65F4DC&amp;currStreakLabel=65F4DC&amp;sideLabels=79B8FF&amp;dates=ADBED4&amp;currStreakNum=F5F9FF&amp;sideNums=F5F9FF" alt="Total contributions, current streak and longest contribution streak">
+</p>
