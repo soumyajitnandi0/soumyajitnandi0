@@ -1,10 +1,17 @@
-<img src="./banner.svg" width="100%" alt="Soumyajit Nandi — AI Engineer and Software Developer in Bengaluru, India">
+<h1 align="center">Soumyajit Nandi</h1>
+<p align="center">
+  <strong>AI Engineer &nbsp;·&nbsp; Software Developer</strong><br>
+  <sub>Bengaluru, India &nbsp; / &nbsp; Polaris School of Technology</sub>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/soumyajit-nandi-5298b4260/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:soumyajitnandi7384@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/nobodyowess/">Instagram</a>
+</p>
 
-I build AI tools that help founders plan campaigns and students decide what to learn next. I’m especially interested in how AI agents retrieve relevant context and how to measure whether that context improves their answers.
+I study Computer Science and build AI tools for founders and students. My work focuses on how AI agents find relevant information and how to test whether it improves their answers.
 
-I’m studying Computer Science at **Polaris School of Technology** in Bengaluru. My experience includes **Deccan AI (SoulAI)**, **Insighte**, and **HackerEarth**.
-
-[LinkedIn](https://www.linkedin.com/in/soumyajit-nandi-5298b4260/) &nbsp; · &nbsp; [Email](mailto:soumyajitnandi7384@gmail.com) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/nobodyowess/)
+**Experience** &nbsp; Deccan AI (SoulAI) &nbsp; · &nbsp; Insighte &nbsp; · &nbsp; HackerEarth
 
 ## Selected projects
 
@@ -39,6 +46,12 @@ A finance dashboard that brings financial data into a single view with interacti
 ## GitHub activity
 
 <p align="center">
-  <img width="39%" align="middle" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumyajitnandi0&amp;theme=github_dark" alt="GitHub stats including stars, commits, pull requests, issues and repositories contributed to">
-  <img width="58.3%" align="middle" src="https://streak-stats.demolab.com/?user=soumyajitnandi0&amp;theme=github-dark-blue&amp;background=0D1117&amp;border=2E343B&amp;ring=65F4DC&amp;fire=65F4DC&amp;currStreakLabel=65F4DC&amp;sideLabels=79B8FF&amp;dates=ADBED4&amp;currStreakNum=F5F9FF&amp;sideNums=F5F9FF" alt="Total contributions, current streak and longest contribution streak">
+  <img width="340" align="middle" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=soumyajitnandi0&amp;theme=github_dark" alt="GitHub stats including stars, commits, pull requests, issues and repositories contributed to">
+  <img width="340" align="middle" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=soumyajitnandi0&amp;theme=github_dark" alt="Top languages by repository count">
+</p>
+<p align="center">
+  <img width="495" align="middle" src="https://streak-stats.demolab.com/?user=soumyajitnandi0&amp;theme=github-dark-blue&amp;background=0D1117&amp;border=2E343B&amp;ring=65F4DC&amp;fire=65F4DC&amp;currStreakLabel=65F4DC&amp;sideLabels=79B8FF&amp;dates=ADBED4&amp;currStreakNum=F5F9FF&amp;sideNums=F5F9FF" alt="Total contributions, current streak and longest contribution streak">
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=soumyajitnandi0&amp;bg_color=0d1117&amp;color=adbed4&amp;line=65f4dc&amp;point=79b8ff&amp;area=true&amp;area_color=225c68&amp;hide_border=true&amp;custom_title=Daily%20contributions" alt="Daily GitHub contributions over the past month">
 </p>
