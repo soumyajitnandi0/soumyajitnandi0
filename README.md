@@ -13,25 +13,13 @@ I study Computer Science and build AI tools for founders and students. My work f
 
 **Experience** &nbsp; Deccan AI (SoulAI) &nbsp; · &nbsp; Insighte &nbsp; · &nbsp; HackerEarth
 
-## Selected projects
+## Featured projects
 
-### [CofoundX ↗](https://github.com/soumyajitnandi0/CofoundX)
-
-A workspace where founders can save company context and reuse it to generate campaigns. The API lets teams switch between AI providers.
-
-`Next.js` `TypeScript` `Express` `MongoDB`
-
-### [GapSense AI ↗](https://github.com/soumyajitnandi0/gapsense-ai)
-
-Helps students and engineers identify gaps in their skills and turn them into a personalized learning plan.
-
-`Gemini` `Next.js` `Node.js` `MongoDB`
-
-### [Zorvyn ↗](https://github.com/soumyajitnandi0/zorvyn)
-
-A finance dashboard that brings financial data into a single view with interactive charts and reusable UI components.
-
-`TypeScript` `Next.js` `Recharts` `Zustand`
+<p align="center">
+  <a href="https://github.com/soumyajitnandi0/CofoundX"><img src="./projects/CofoundX.svg" width="274" alt="CofoundX — Founders can save company context and reuse it to draft marketing campaigns. Next.js · Express · MongoDB"></a>
+  <a href="https://github.com/soumyajitnandi0/gapsense-ai"><img src="./projects/gapsense-ai.svg" width="274" alt="GapSense AI — Students can spot gaps in their skills and build a personalized learning plan. Gemini · Next.js · Node.js"></a>
+  <a href="https://github.com/soumyajitnandi0/zorvyn"><img src="./projects/zorvyn.svg" width="274" alt="Zorvyn — An interactive finance dashboard for exploring trends with charts and reusable UI components. TypeScript · Recharts · Zustand"></a>
+</p>
 
 ## Tech stack
 

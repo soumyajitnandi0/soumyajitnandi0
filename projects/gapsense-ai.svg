@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="222" viewBox="0 0 274 222"><title>GapSense AI</title><rect x=".5" y=".5" width="273" height="221" rx="15" fill="#0d1522" stroke="#2a394d"/>
+<rect x="19" y="18" width="36" height="36" rx="10" fill="#82baff" fill-opacity=".11"/>
+<g fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+<path transform="translate(25 24)" stroke="#82baff" d="M4 20V15H10V10H16V5H21 M16 5H21V10"/>
+<path stroke="#9aadc4" d="M239 39l12 -12m-11 0h11v11"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="19" y="86" fill="#f5f8ff" font-size="22" font-weight="bold">GapSense AI</text><text x="19" y="113" fill="#c1ccdb" font-size="14">Students can spot gaps in their</text><text x="19" y="133" fill="#c1ccdb" font-size="14">skills and build a personalized</text><text x="19" y="153" fill="#c1ccdb" font-size="14">learning plan.</text><rect x="19" y="178" width="55.5" height="25" rx="6" fill="#82baff" fill-opacity=".09"/><text x="46.75" text-anchor="middle" y="195" font-size="12" fill="#82baff">Gemini</text><rect x="80.5" y="178" width="61.75" height="25" rx="6" fill="#82baff" fill-opacity=".09"/><text x="111.375" text-anchor="middle" y="195" font-size="12" fill="#82baff">Next.js</text><rect x="148.25" y="178" width="61.75" height="25" rx="6" fill="#82baff" fill-opacity=".09"/><text x="179.125" text-anchor="middle" y="195" font-size="12" fill="#82baff">Node.js</text></g></svg>

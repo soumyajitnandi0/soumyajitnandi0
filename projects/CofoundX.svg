@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="222" viewBox="0 0 274 222"><title>CofoundX</title><rect x=".5" y=".5" width="273" height="221" rx="15" fill="#0d1522" stroke="#2a394d"/>
+<rect x="19" y="18" width="36" height="36" rx="10" fill="#60e6cd" fill-opacity=".11"/>
+<g fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+<path transform="translate(25 24)" stroke="#60e6cd" d="M2 8 12 3 22 8 12 13Z M2 12 12 17 22 12 M2 16 12 21 22 16"/>
+<path stroke="#9aadc4" d="M239 39l12 -12m-11 0h11v11"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="19" y="86" fill="#f5f8ff" font-size="22" font-weight="bold">CofoundX</text><text x="19" y="113" fill="#c1ccdb" font-size="14">Founders can save company</text><text x="19" y="133" fill="#c1ccdb" font-size="14">context and reuse it to draft</text><text x="19" y="153" fill="#c1ccdb" font-size="14">marketing campaigns.</text><rect x="19" y="178" width="61.75" height="25" rx="6" fill="#60e6cd" fill-opacity=".09"/><text x="49.875" text-anchor="middle" y="195" font-size="12" fill="#60e6cd">Next.js</text><rect x="86.75" y="178" width="61.75" height="25" rx="6" fill="#60e6cd" fill-opacity=".09"/><text x="117.625" text-anchor="middle" y="195" font-size="12" fill="#60e6cd">Express</text><rect x="154.5" y="178" width="61.75" height="25" rx="6" fill="#60e6cd" fill-opacity=".09"/><text x="185.375" text-anchor="middle" y="195" font-size="12" fill="#60e6cd">MongoDB</text></g></svg>
