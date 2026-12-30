@@ -11,7 +11,13 @@
 
 I study Computer Science and build AI tools for founders and students. My work focuses on how AI agents find relevant information and how to test whether it improves their answers.
 
-**Experience** &nbsp; Deccan AI (SoulAI) &nbsp; · &nbsp; Insighte &nbsp; · &nbsp; HackerEarth
+## Experience
+
+<p align="center">
+  <a href="https://www.deccan.ai/"><img width="274" src="./experience/deccan.svg" alt="Deccan AI (SoulAI)"></a>
+  <a href="https://insighte.in/"><img width="274" src="./experience/insighte.svg" alt="Insighte"></a>
+  <a href="https://www.hackerearth.com/"><img width="274" src="./experience/hackerearth.svg" alt="HackerEarth"></a>
+</p>
 
 ## Featured projects
 
